@@ -1,0 +1,1 @@
+When a router receives a packet, what steps does it go through to decide where to send the packet to next? routers use forwarding tables to determine where a packet should go. 
