@@ -1,0 +1,1 @@
+**What is required for devices on different VLANs to ping each other?** A router is required connected to a trunk-port interface.
